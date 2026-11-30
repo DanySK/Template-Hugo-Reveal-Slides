@@ -6,7 +6,7 @@ ARG TARGETARCH
 # Hugo and Dart Sass are installed from the official releases, matching the versions used in CI:
 # Hugo >= 0.170 has no built-in Sass compiler, and Alpine does not ship Dart Sass in its stable repositories
 # renovate: datasource=github-releases depName=gohugoio/hugo
-ARG HUGO_VERSION=0.170.1
+ARG HUGO_VERSION=0.171.0
 # renovate: datasource=github-releases depName=sass/dart-sass
 ARG DART_SASS_VERSION=1.108.2
 RUN apk add --no-cache ruby git inotify-tools
