@@ -29,7 +29,7 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3.3.0
         with:
-          hugo-version: 0.170.1
+          hugo-version: 0.171.0
       - name: Install Dart Sass
         # Hugo >= 0.170 has no built-in Sass compiler: the theme SCSS needs Dart Sass
         run: sudo snap install dart-sass
